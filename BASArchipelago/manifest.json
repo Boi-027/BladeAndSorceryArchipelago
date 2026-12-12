@@ -1,0 +1,12 @@
+{
+  "Name": "Archipelago Multiworld",
+  "Description": "Archipelago multiworld randomizer for Blade and Sorcery. Randomizes weapons, spells, skills, levels, and crystals across multiple games.",
+  "Author": "AP Community",
+  "ModVersion": "0.1.0",
+  "GameVersion": "1.0.0.0",
+  "Scripts": [
+    "BASArchipelago.ArchipelagoMod",
+    "BASArchipelago.WaveEventHandler",
+    "BASArchipelago.ItemGateHandler"
+  ]
+}

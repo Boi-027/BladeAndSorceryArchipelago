@@ -1,0 +1,21 @@
+# Build output
+bin/
+obj/
+
+# NuGet
+*.nupkg
+packages/
+
+# IDE
+.vs/
+*.user
+*.suo
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
