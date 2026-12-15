@@ -1,6 +1,10 @@
 # Build output
 bin/
 obj/
+dist/
+launcher/build/
+launcher/payload/
+*.spec
 
 # NuGet
 *.nupkg
